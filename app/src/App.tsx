@@ -99,9 +99,9 @@ export default function App() {
   const openVisitEnquiry = () => {
     setActiveEnquiry({
       title: 'Store Visit & Trial Request',
-      code: 'VISIT-S17',
+      code: 'VISIT-S71',
       message:
-        'Hello Aman Sandhu Boutique, I’d like to enquire about booking a store visit / trial at your Sector 17, Chandigarh boutique. Please let me know the available options.',
+        'Hello Aman Sandhu Boutique, I’d like to enquire about booking a store visit / trial at your Sector 71, Mohali boutique. Please let me know the available options.',
       mode: 'visit',
     });
   };
@@ -167,7 +167,7 @@ export default function App() {
                 Aman Sandhu <span className="italic font-medium">Boutique</span>
               </h1>
               <p className="font-body text-[14px] leading-[22px] text-on-surface-variant text-pretty">
-                Bespoke Bridal &amp; Luxury Occasion Wear — curated looks made to order in our Sector 17 atelier.
+                Bespoke Bridal &amp; Luxury Occasion Wear — curated looks made to order in our Sector 71, Mohali atelier.
               </p>
 
               <div className="flex flex-col gap-1.5 pt-2">
@@ -378,7 +378,7 @@ export default function App() {
               </div>
 
               <p className="font-body text-[14px] leading-[22px] text-on-surface-variant text-pretty">
-                Every bridal lehenga and festive suit can be tailored to your measurements with in-store trials at our Sector 17, Chandigarh boutique (service details subject to owner confirmation).
+                Every bridal lehenga and festive suit can be tailored to your measurements with in-store trials at our Sector 71, Mohali boutique (service details subject to owner confirmation).
               </p>
 
               <button
@@ -461,8 +461,8 @@ export default function App() {
 
               <ResilientImage
                 src={STOREFRONT_IMAGE_URL}
-                alt="Aman Sandhu Boutique brick storefront with potted plants in Sector 17, Chandigarh"
-                fallbackLabel="Sector 17 Storefront"
+                alt="Aman Sandhu Boutique brick storefront with potted plants in Sector 71, Mohali"
+                fallbackLabel="Sector 71 Storefront"
                 containerClassName="aspect-[16/10] w-full rounded-sm border border-outline-variant"
                 className={STOREFRONT_IMAGE_CLASS}
               />

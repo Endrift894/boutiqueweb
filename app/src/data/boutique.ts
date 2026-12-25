@@ -62,10 +62,10 @@ export const BOUTIQUE_CONFIG: BoutiqueConfig = {
   shortName: 'Aman Sandhu',
   businessType: 'Indian designer suits and couture',
   tagline: 'Indian Couture, Defined by Legacy',
-  location: 'Sector 17, Chandigarh',
-  otherListedLocations: ['Sector 71, Mohali', 'Amritsar'],
+  location: 'Sector 71, Mohali',
+  otherListedLocations: ['Amritsar'],
   locationNote:
-    'Public listings also identify stores in Sector 71, Mohali and Amritsar. They do not independently verify the Sector 17, Chandigarh shop pin.',
+    'Public listings also identify a store in Amritsar. Confirm the Sector 71, Mohali address and map pin with the boutique.',
   contactsConfirmed: cleanEnv(import.meta.env.VITE_CONTACTS_CONFIRMED).toLowerCase() !== 'false',
   whatsappNumber: digitsOnly(envWhatsapp || '+91 79860 01228'),
   storePhone: envPhone || '+91 79860 01228',
@@ -128,7 +128,7 @@ export const LOOKBOOK_ITEMS: LookItem[] = [
     shortDescription:
       'Aqua silk ensemble paired with hand-finished gota and resham organza dupatta.',
     detailNote:
-      'A luminous aqua bridal ensemble finished with hand-guided gota patti borders and a sheer multi-hued organza dupatta. Custom blouse cuts, skirt flair, and dupatta edging are tailored during your Sector 17 atelier fittings.',
+      'A luminous aqua bridal ensemble finished with hand-guided gota patti borders and a sheer multi-hued organza dupatta. Custom blouse cuts, skirt flair, and dupatta edging are tailored during your Sector 71, Mohali atelier fittings.',
     fabric: 'Pure Silk & Organza',
     embroidery: 'Hand-guided Gota Patti & Resham',
     leadTime: 'Made to order · Confirm timeline on WhatsApp',
