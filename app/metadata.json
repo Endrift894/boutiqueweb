@@ -1,0 +1,6 @@
+{
+  "name": "Aman Sandhu Boutique",
+  "description": "Digital couture lookbook for Aman Sandhu Boutique in Sector 17, Chandigarh featuring bespoke bridal lehengas, festive suits, custom trousseau pieces, and direct WhatsApp enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

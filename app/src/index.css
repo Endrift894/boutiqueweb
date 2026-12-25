@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-ivory: #F6F0E8;
+  --color-deep-charcoal: #252321;
+  --color-antique-gold: #B69A65;
+  --color-dusty-rose: #C58F91;
+  --color-sage-green: #A4AA8B;
+  --color-muted-brown: #806C5C;
+
+  --color-primary: #252321;
+  --color-on-primary: #F6F0E8;
+  --color-secondary: #725B2C;
+  --color-on-secondary: #FFFFFF;
+  --color-tertiary: #444930;
+  --color-on-tertiary: #FFFFFF;
+
+  --color-surface: #F6F0E8;
+  --color-surface-container-low: #EFE7DC;
+  --color-surface-container: #E7E2DA;
+  --color-surface-container-high: #DDD6CC;
+  --color-on-surface: #252321;
+  --color-on-surface-variant: #615E58;
+  --color-outline: #806C5C;
+  --color-outline-variant: #CEC6BE;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Cormorant Garamond", Georgia, serif;
+  --font-body: "PT Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-label: "PT Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background-color: #F6F0E8;
+    color: #252321;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Custom hairline scrollbars for horizontal tablists */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
