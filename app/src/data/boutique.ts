@@ -77,7 +77,7 @@ export const BOUTIQUE_CONFIG: BoutiqueConfig = {
     'https://www.instagram.com/amansandhuboutique/',
   mapsUrl:
     cleanEnv(import.meta.env.VITE_MAPS_URL) ||
-    'https://maps.app.goo.gl/Rveq5m45QAZDQdCQ7',
+    'https://www.google.com/maps/search/?api=1&query=Aman%20Sandhu%20Boutique%20Sector%2071%20Mohali',
   priceDisclaimer:
     'Note: Bridal starting price from ₹9,000 per WeddingWire listing. Indicative piece estimates (₹9,000–₹40,000) are demo placeholders requiring boutique confirmation.',
 };

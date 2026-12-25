@@ -11,20 +11,29 @@ npm ci
 npm run dev
 ```
 
-## Deploy to Cloudflare Pages
+## Deploy to Cloudflare Workers
 
-In the Pages project settings, use:
+This project deploys as a Cloudflare Worker with static assets. Keep the
+GitHub-connected Workers deployment enabled and configure the build settings:
 
 | Setting | Value |
 | --- | --- |
 | Root directory | `app` |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
-| Node.js version | `22.12.0` or newer, using `NODE_VERSION=22.12.0` |
+| Node.js version | `22.12.0` or newer |
 
-Configure the optional `VITE_*` boutique contact variables in the Pages build
-environment to override the defaults in `src/data/boutique.ts`. These values
-are public because Vite embeds them in the browser bundle; do not add secrets.
-There is no server-side API or Cloudflare Worker required.
+`wrangler.jsonc` configures the Worker to publish `./dist` as static assets and
+serve `index.html` for unmatched routes. There is no separate output-directory
+setting for Workers Builds: Wrangler reads the assets directory from this
+configuration. Do not configure the project as Cloudflare Pages or point it at
+the repository's source `index.html`.
 
-The `public/_redirects` file provides the SPA fallback for direct route requests.
+Vite builds the production HTML entry and rewrites its development
+`/src/main.tsx` entry to hashed JavaScript and CSS bundles in `dist/assets/`.
+Cloudflare Workers static assets serve those files with their correct MIME
+types. The `public/_redirects` file is retained for compatibility with Pages
+but SPA routing on Workers is configured in `wrangler.jsonc`.
+
+Configure optional `VITE_*` boutique contact variables in the Workers build
+environment to override defaults in `src/data/boutique.ts`. These values are
+public because Vite embeds them in the browser bundle; do not add secrets.

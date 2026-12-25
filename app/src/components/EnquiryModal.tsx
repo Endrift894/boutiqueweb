@@ -140,7 +140,7 @@ export function EnquiryModal({ enquiry, onClose }: EnquiryModalProps) {
 
             {!isConfirmed && (
               <p className="font-label text-[12px] leading-relaxed text-on-surface-variant">
-                Note: Public listings also show Sector 71, Mohali and Amritsar stores. Confirm the Sector 17, Chandigarh number with the owner before launch.
+                Note: Public listings also show Sector 71, Mohali and Amritsar stores. Confirm this contact number with the owner before launch.
               </p>
             )}
 
@@ -221,7 +221,7 @@ export function EnquiryModal({ enquiry, onClose }: EnquiryModalProps) {
               <>
                 <div className="rounded-sm border border-outline-variant bg-surface-container-low p-3.5">
                   <p className="font-label text-[11px] leading-relaxed text-on-surface-variant">
-                    Awaiting owner confirmation: Verify the published number below belongs to Sector 17, Chandigarh before enabling automatic redirects.
+                    Awaiting owner confirmation: Verify the published number belongs to the Sector 71, Mohali boutique before enabling automatic redirects.
                   </p>
                   <div className="mt-3 flex flex-col border-t border-outline-variant">
                     {primaryWhatsappUrl && (
